@@ -1,0 +1,23 @@
+name: smart_permission_kit
+description: >-
+  Play Store permission rationale bottom sheet, permanent-denial App Settings
+  recovery guide, and pluggable permission gateway for Flutter (EN/Bangla).
+version: 0.1.0
+repository: https://github.com/Keshab1997/smart_permission_kit
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.22.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
